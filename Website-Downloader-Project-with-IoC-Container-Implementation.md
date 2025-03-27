@@ -64,7 +64,7 @@ Benefits of Using IoC
 Tech Details
 -------------
 
-1. **IoC Container Library:** We will use a popular IoC container library (e.g., Autofac or Ninject) to manage dependencies between our classes.
+1. **IoC Container Library:** We will use a popular IoC container library (e.g., Autofac or Ninject) to manage dependencies between our classes. Currently, we are using Microsoft.Extensions.DependencyInjection;
 2. **Dependency Injection:** Constructor injection is used to inject dependencies into our Website Downloader classes.
 3. **Interfaces:** All dependencies are defined as interfaces, allowing us to switch technology stacks while maintaining the same interface implementation.
 
